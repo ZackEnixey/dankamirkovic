@@ -1,0 +1,219 @@
+.section {
+  padding: var(--space-2xl) 0;
+  background: var(--cream);
+}
+.header { margin-bottom: 3.5rem; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 3rem;
+  align-items: start;
+}
+
+/* Featured */
+.featured {
+  background: var(--cream-dark);
+  border-radius: 20px;
+  padding: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+.featured::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--orange), var(--plum));
+}
+.quoteIcon {
+  font-family: var(--ff-display);
+  font-size: 8rem;
+  line-height: 0.7;
+  color: var(--orange);
+  opacity: 0.15;
+  position: absolute;
+  top: 2rem;
+  right: 2.5rem;
+  user-select: none;
+  pointer-events: none;
+}
+.stars {
+  display: flex;
+  gap: 3px;
+  margin-bottom: 1.5rem;
+}
+.quote {
+  font-family: var(--ff-display);
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--brown);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+}
+.reviewer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--orange-pale);
+}
+.name {
+  font-family: var(--ff-body);
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--brown);
+}
+.role {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-top: 1px;
+}
+.look {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--orange);
+  background: var(--orange-pale);
+  padding: 0.2rem 0.6rem;
+  border-radius: 100px;
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.navBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid var(--beige-mid);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: transparent;
+}
+.navBtn:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+  background: var(--orange-pale);
+}
+.dots {
+  display: flex;
+  gap: 6px;
+  flex: 1;
+  justify-content: center;
+}
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--beige-mid);
+  border: none;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  padding: 0;
+}
+.dotActive {
+  width: 22px;
+  border-radius: 3px;
+  background: var(--orange);
+}
+
+/* Mini Stack */
+.miniStack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.ratingBadge {
+  background: linear-gradient(135deg, var(--orange) 0%, var(--brown-mid) 100%);
+  border-radius: 16px;
+  padding: 1.75rem;
+  color: var(--white);
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.ratingNum {
+  font-family: var(--ff-display);
+  font-size: 3.5rem;
+  font-weight: 400;
+  line-height: 1;
+}
+.ratingLabel {
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.ratingDivider {
+  height: 1px;
+  background: rgba(255,255,255,0.25);
+  margin: 0.25rem 0;
+}
+.ratingCount {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.miniCard {
+  background: var(--cream-dark);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  gap: 0.875rem;
+  align-items: flex-start;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: 1.5px solid transparent;
+}
+.miniCard:hover {
+  border-color: var(--orange-light);
+  transform: translateX(4px);
+}
+.miniAvatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.miniContent { flex: 1; }
+.miniName {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--brown);
+  margin: 3px 0 4px;
+}
+.miniText {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .layout { grid-template-columns: 1fr; }
+  .miniStack { display: grid; grid-template-columns: repeat(2, 1fr); }
+  .ratingBadge { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  .featured { padding: 2rem; }
+  .miniStack { grid-template-columns: 1fr; }
+  .ratingBadge { grid-column: span 1; }
+}
