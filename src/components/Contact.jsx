@@ -94,11 +94,11 @@ export default function Contact() {
                 <h3>Studio Location</h3>
               </div>
               <p>Severni Put BB, Budva, 21000, Budva</p>
-              <p className={styles.locationNote}>On-location services available across Belgrade and beyond.</p>
-              <div className={styles.mapPlaceholder} aria-label="Map of Belgrade studio location">
+              <p className={styles.locationNote}>On-location services available across Novi Sad and beyond.</p>
+              <div className={styles.mapPlaceholder} aria-label="Map of Novi Sad studio location">
                 <img
                   src="https://images.squarespace-cdn.com/content/v1/5db2c1c870cf53160ba6a917/e62fe82e-18f7-4fe3-9373-1d787740f043/1%2B-%2B4.jpeg"
-                  alt="Belgrade city - Danka Mirković makeup studio location"
+                  alt="Novi Sad city - Danka Mirković makeup studio location"
                   loading="lazy"
                 />
                 <div className={styles.mapPin}>

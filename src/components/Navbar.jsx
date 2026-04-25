@@ -28,7 +28,7 @@ export default function Navbar() {
       <div className={`container ${styles.inner}`}>
         <a href="#" className={styles.logo} onClick={close}>
           <span className={styles.logoScript}>Danka</span>
-          <span className={styles.logoSub}>Radović</span>
+          <span className={styles.logoSub}>Mirković</span>
         </a>
 
         <nav className={`${styles.nav} ${open ? styles.navOpen : ''}`}>

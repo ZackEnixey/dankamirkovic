@@ -5,14 +5,14 @@ const articles = [
   {
     id: 'best-bridal-makeup-belgrade',
     slug: 'best-bridal-makeup-belgrade',
-    title: 'Best Bridal Makeup in Belgrade: What Every Bride Should Know',
-    excerpt: 'Choosing the right makeup artist for your wedding day is one of the most important beauty decisions you will make. Here is everything you need to know about bridal makeup in Belgrade - from trial sessions to long-wear formulas that last the entire day.',
+    title: 'Best Bridal Makeup in Novi Sad: What Every Bride Should Know',
+    excerpt: 'Choosing the right makeup artist for your wedding day is one of the most important beauty decisions you will make. Here is everything you need to know about bridal makeup in Novi Sad - from trial sessions to long-wear formulas that last the entire day.',
     image: 'https://images.unsplash.com/photo-1607748862156-7c548e7e98f4?w=700&q=80&auto=format&fit=crop',
     category: 'Bridal',
-    date: 'March 12, 2025',
+    date: 'March 12, 2026',
     readTime: '5 min read',
     featured: true,
-    keywords: 'bridal makeup Belgrade, wedding makeup artist Belgrade, šminkanje za venčanje Beograd',
+    keywords: 'bridal makeup Novi Sad, wedding makeup artist Novi Sad, šminkanje za venčanje Beograd',
   },
   {
     id: 'professional-makeup-artist-weddings',
@@ -21,7 +21,7 @@ const articles = [
     excerpt: 'Your wedding photos last forever. Discover why hiring a professional makeup artist - not a friend with good taste - is the smartest investment you can make for your wedding day beauty.',
     image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80&auto=format&fit=crop',
     category: 'Tips',
-    date: 'February 5, 2025',
+    date: 'February 5, 2026',
     readTime: '6 min read',
     featured: false,
     keywords: 'professional makeup artist wedding, wedding makeup Serbia, makeup for weddings',
@@ -33,7 +33,7 @@ const articles = [
     excerpt: 'A glam look should last from the aperitivo to the last dance. These professional techniques - from primer layering to setting sprays - will keep your makeup locked in place through any event.',
     image: 'https://images.unsplash.com/photo-1631212518684-c47c6ab38de9?w=700&q=80&auto=format&fit=crop',
     category: 'Tips & Tricks',
-    date: 'January 20, 2025',
+    date: 'January 20, 2026',
     readTime: '4 min read',
     featured: false,
     keywords: 'long lasting makeup tips, glam makeup tips, how to make makeup last all night',
@@ -74,7 +74,7 @@ export default function Blog() {
               <div className={styles.meta}>
                 <span className={styles.metaItem}>
                   <Calendar size={12} />
-                  <time dateTime="2025-03-12" itemProp="datePublished">{featured.date}</time>
+                  <time dateTime="2026-03-12" itemProp="datePublished">{featured.date}</time>
                 </span>
                 <span className={styles.metaItem}>
                   <Clock size={12} />
@@ -133,10 +133,10 @@ export default function Blog() {
         {/* SEO keyword blurb */}
         <div className={styles.seoBanner}>
           <div className={styles.seoText}>
-            <h3>Looking for a professional makeup artist in Belgrade?</h3>
+            <h3>Looking for a professional makeup artist in Novi Sad?</h3>
             <p>
-              Danka Mirković offers bridal makeup, event makeup, and photoshoot services across Belgrade and Serbia.
-              With over 8 years of experience and 500+ satisfied brides, she is one of Belgrade's most sought-after
+              Danka Mirković offers bridal makeup, event makeup, and photoshoot services across Novi Sad and Serbia.
+              With over 8 years of experience and 500+ satisfied brides, she is one of Novi Sad's most sought-after
               makeup artists. Book your consultation today.
             </p>
           </div>

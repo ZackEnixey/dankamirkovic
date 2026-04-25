@@ -16,7 +16,7 @@ export default function About() {
           <div className={styles.imageCollage}>
             <div className={styles.imgMain}>
               <img
-                src="https://images.unsplash.com/photo-1487412947147-5cebf100d6a6?w=800&q=80&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80&auto=format&fit=crop"
                 alt="Danka Mirković professional makeup artist portrait"
                 loading="lazy"
               />
@@ -44,7 +44,7 @@ export default function About() {
             <div className={styles.ornament}>✦ ── ✦</div>
 
             <p className={styles.bio}>
-              I'm <strong>Danka Mirković</strong>, a certified professional makeup artist based in Belgrade, Serbia.
+              I'm <strong>Danka Mirković</strong>, a certified professional makeup artist based in Novi Sad, Serbia.
               Born into a family of artists, I've spent over eight years transforming the way women see themselves -
               one brushstroke at a time.
             </p>

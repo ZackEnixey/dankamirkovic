@@ -16,16 +16,16 @@ export default function Hero() {
       </div>
 
       {/* Decorative vertical text */}
-      <span className={styles.verticalText} aria-hidden="true">Belgrade · Serbia</span>
+      <span className={styles.verticalText} aria-hidden="true">Novi Sad · Serbia</span>
 
       {/* Content */}
       <div className={`container ${styles.content}`}>
         <div className={styles.textBlock}>
           <p className={`section-tag animate-fadeUp ${styles.eyebrow}`} style={{ color: 'var(--orange-light)' }}>
-            ✦ Est. 2015 · Belgrade
+            ✦ Est. 2015 · Novi Sad
           </p>
           <h1 className={`${styles.headline} animate-fadeUp delay-1`}>
-            <em>Danka</em><br />Radović
+            <em>Danka</em><br />Mirković
           </h1>
           <p className={`${styles.subtitle} animate-fadeUp delay-2`}>
             Professional Makeup Artist

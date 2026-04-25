@@ -28,7 +28,7 @@ export default function Footer() {
           <div className={styles.stripeInner}>
             <div>
               <h3>Ready to book your appointment?</h3>
-              <p>Limited spots available - especially for 2025 brides.</p>
+              <p>Limited spots available - especially for 2026 brides.</p>
             </div>
             <div className={styles.stripeActions}>
               <a href="#contact" className="btn-primary">Book Now</a>
@@ -54,11 +54,11 @@ export default function Footer() {
             <div className={styles.brand}>
               <div className={styles.logo}>
                 <span className={styles.logoScript}>Danka</span>
-                <span className={styles.logoSub}>Radović · Makeup Artist</span>
+                <span className={styles.logoSub}>Mirković · Makeup Artist</span>
               </div>
               <p className={styles.tagline}>
                 Creating timeless beauty for your most unforgettable moments -
-                in Belgrade and across Serbia.
+                in Novi Sad and across Serbia.
               </p>
               <div className={styles.socials}>
                 <a
@@ -122,7 +122,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <span className={styles.contactLabel}>Location</span>
-                  <span className={styles.contactText}>Knez Mihailova 10,<br />Belgrade, Serbia</span>
+                  <span className={styles.contactText}>Knez Mihailova 10,<br />Novi Sad, Serbia</span>
                 </li>
                 <li>
                   <span className={styles.contactLabel}>Hours</span>
@@ -140,7 +140,7 @@ export default function Footer() {
           <div className={styles.barInner}>
             <p>© {new Date().getFullYear()} Danka Mirković. All rights reserved.</p>
             <p className={styles.credit}>
-              Made with <Heart size={12} fill="var(--orange)" color="var(--orange)" /> in Belgrade
+              Made with <Heart size={12} fill="var(--orange)" color="var(--orange)" /> in Novi Sad
             </p>
             <div className={styles.legal}>
               <a href="/privacy" className={styles.legalLink}>Privacy Policy</a>
