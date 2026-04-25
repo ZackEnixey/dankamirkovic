@@ -27,7 +27,7 @@ export default function Navbar() {
     <header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
         <a href="#" className={styles.logo} onClick={close}>
-          <span className={styles.logoScript}>Danka</span>
+          <span className={styles.logoScript}>Zharia</span>
           <span className={styles.logoSub}>Mirković</span>
         </a>
 

@@ -53,7 +53,7 @@ export default function Footer() {
             {/* Brand col */}
             <div className={styles.brand}>
               <div className={styles.logo}>
-                <span className={styles.logoScript}>Danka</span>
+                <span className={styles.logoScript}>Zharia</span>
                 <span className={styles.logoSub}>Mirković · Makeup Artist</span>
               </div>
               <p className={styles.tagline}>
@@ -138,7 +138,7 @@ export default function Footer() {
       <div className={styles.bar}>
         <div className="container">
           <div className={styles.barInner}>
-            <p>© {new Date().getFullYear()} Danka Mirković. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Zharia Mirković. All rights reserved.</p>
             <p className={styles.credit}>
               Made with <Heart size={12} fill="var(--orange)" color="var(--orange)" /> in Novi Sad
             </p>

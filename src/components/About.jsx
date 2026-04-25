@@ -9,7 +9,7 @@ const pillars = [
 
 export default function About() {
   return (
-    <section id="about" className={styles.about} aria-label="About Danka">
+    <section id="about" className={styles.about} aria-label="About Zharia">
       <div className="container">
         <div className={styles.grid}>
           {/* Image collage */}
@@ -17,7 +17,7 @@ export default function About() {
             <div className={styles.imgMain}>
               <img
                 src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=1200&q=80&auto=format&fit=crop"
-                alt="Danka Mirković professional makeup artist portrait"
+                alt="Zharia Mirković professional makeup artist portrait"
                 loading="lazy"
               />
             </div>
@@ -44,7 +44,7 @@ export default function About() {
             <div className={styles.ornament}>✦ ── ✦</div>
 
             <p className={styles.bio}>
-              I'm <strong>Danka Mirković</strong>, a certified professional makeup artist based in Novi Sad, Serbia.
+              I'm <strong>Zharia Mirković</strong>, a certified professional makeup artist based in Novi Sad, Serbia.
               Born into a family of artists, I've spent over eight years transforming the way women see themselves -
               one brushstroke at a time.
             </p>

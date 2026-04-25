@@ -135,7 +135,7 @@ export default function Blog() {
           <div className={styles.seoText}>
             <h3>Looking for a professional makeup artist in Novi Sad?</h3>
             <p>
-              Danka Mirković offers bridal makeup, event makeup, and photoshoot services across Novi Sad and Serbia.
+              Zharia Mirković offers bridal makeup, event makeup, and photoshoot services across Novi Sad and Serbia.
               With over 8 years of experience and 500+ satisfied brides, she is one of Novi Sad's most sought-after
               makeup artists. Book your consultation today.
             </p>

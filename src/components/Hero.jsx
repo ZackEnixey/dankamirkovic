@@ -25,7 +25,7 @@ export default function Hero() {
             ✦ Est. 2015 · Novi Sad
           </p>
           <h1 className={`${styles.headline} animate-fadeUp delay-1`}>
-            <em>Danka</em><br />Mirković
+            <em>Zharia</em><br />Mirković
           </h1>
           <p className={`${styles.subtitle} animate-fadeUp delay-2`}>
             Professional Makeup Artist
