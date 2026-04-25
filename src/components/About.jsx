@@ -9,7 +9,7 @@ const pillars = [
 
 export default function About() {
   return (
-    <section id="about" className={styles.about} aria-label="About Zharia">
+    <section id="about" className={styles.about} aria-label="About Danka">
       <div className="container">
         <div className={styles.grid}>
           {/* Image collage */}
@@ -17,7 +17,7 @@ export default function About() {
             <div className={styles.imgMain}>
               <img
                 src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=1200&q=80&auto=format&fit=crop"
-                alt="Zharia Mirković professional makeup artist portrait"
+                alt="Danka Mirković professional makeup artist portrait"
                 loading="lazy"
               />
             </div>
@@ -43,17 +43,17 @@ export default function About() {
 
             <div className={styles.ornament}>✦ ── ✦</div>
 
-            <p className={styles.bio}>
-              I'm <strong>Zharia Mirković</strong>, a certified professional makeup artist based in Novi Sad, Serbia.
-              Born into a family of artists, I've spent over eight years transforming the way women see themselves -
-              one brushstroke at a time.
-            </p>
-            <p className={styles.bio}>
-              My approach blends classical European technique with a modern editorial eye.
-              Whether you're walking down the aisle, stepping in front of a camera, or simply
-              celebrating life - I craft looks that feel authentically, beautifully <em>you</em>.
+           <p className={styles.bio}>
+              Ja sam <strong>Danka Mirković</strong>, sertifikovani profesionalni makeup artist iz Novog Sada, Srbija.
+              Rođena u porodici umetnika, više od osam godina pomažem ženama da vide svoju lepotu na novi način,
+              potez četkice po potez.
             </p>
 
+            <p className={styles.bio}>
+              Moj pristup spaja klasičnu evropsku tehniku sa modernim editorial stilom.
+              Bilo da koračaš ka oltaru, staješ pred kameru ili jednostavno slaviš život,
+              kreiram izgled u kome ćeš se osećati autentično, prelepo i potpuno <em>svoja</em>.
+            </p>
             <div className={styles.pillars}>
               {pillars.map(({ icon: Icon, label, desc }) => (
                 <div key={label} className={styles.pillar}>

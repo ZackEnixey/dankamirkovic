@@ -95,6 +95,8 @@ h1, h2, h3, h4, h5 {
   font-weight: 400;
   color: var(--brown);
   margin-bottom: var(--space-sm);
+  margin: 0 auto;
+  text-align: center;
 }
 
 .section-subtitle {
@@ -103,6 +105,8 @@ h1, h2, h3, h4, h5 {
   font-weight: 300;
   max-width: 520px;
   line-height: 1.8;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .container {

@@ -2,12 +2,12 @@ import { Instagram, Heart } from 'lucide-react'
 import styles from './Footer.module.css'
 
 const navLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Gallery', href: '#gallery' },
+  { label: 'O nama', href: '#about' },
+  { label: 'Usluge', href: '#services' },
+  { label: 'Galerija', href: '#gallery' },
   { label: 'Testimonials', href: '#testimonials' },
   { label: 'Blog', href: '#blog' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Kontakt', href: '#contact' },
 ]
 
 const serviceLinks = [
@@ -31,7 +31,7 @@ export default function Footer() {
               <p>Limited spots available - especially for 2026 brides.</p>
             </div>
             <div className={styles.stripeActions}>
-              <a href="#contact" className="btn-primary">Book Now</a>
+              <a href="#contact" className="btn-primary">Zakaži termin</a>
               <a
                 href="https://wa.me/38162442124"
                 className="btn-ghost"
@@ -53,12 +53,12 @@ export default function Footer() {
             {/* Brand col */}
             <div className={styles.brand}>
               <div className={styles.logo}>
-                <span className={styles.logoScript}>Zharia</span>
+                <span className={styles.logoScript}>Danka</span>
                 <span className={styles.logoSub}>Mirković · Makeup Artist</span>
               </div>
               <p className={styles.tagline}>
-                Creating timeless beauty for your most unforgettable moments -
-                in Novi Sad and across Serbia.
+                Stvaramo bezvremensku lepotu za tvoje najnezaboravnije trenutke. -
+                Novi Sad, Beograd, Apatin, Budva.
               </p>
               <div className={styles.socials}>
                 <a
@@ -122,7 +122,7 @@ export default function Footer() {
                 </li>
                 <li>
                   <span className={styles.contactLabel}>Location</span>
-                  <span className={styles.contactText}>Knez Mihailova 10,<br />Novi Sad, Serbia</span>
+                  <span className={styles.contactText}>Vojvode Bojovića 12,<br />Novi Sad, Serbia</span>
                 </li>
                 <li>
                   <span className={styles.contactLabel}>Hours</span>
@@ -138,7 +138,7 @@ export default function Footer() {
       <div className={styles.bar}>
         <div className="container">
           <div className={styles.barInner}>
-            <p>© {new Date().getFullYear()} Zharia Mirković. All rights reserved.</p>
+            <p>© {new Date().getFullYear()} Danka Mirković. All rights reserved.</p>
             <p className={styles.credit}>
               Made with <Heart size={12} fill="var(--orange)" color="var(--orange)" /> in Novi Sad
             </p>

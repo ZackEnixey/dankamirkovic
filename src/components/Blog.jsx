@@ -5,9 +5,9 @@ const articles = [
   {
     id: 'best-bridal-makeup-belgrade',
     slug: 'best-bridal-makeup-belgrade',
-    title: 'Best Bridal Makeup in Novi Sad: What Every Bride Should Know',
-    excerpt: 'Choosing the right makeup artist for your wedding day is one of the most important beauty decisions you will make. Here is everything you need to know about bridal makeup in Novi Sad - from trial sessions to long-wear formulas that last the entire day.',
-    image: 'https://images.unsplash.com/photo-1607748862156-7c548e7e98f4?w=700&q=80&auto=format&fit=crop',
+    title: 'Najbolja svadbena šminka u Novom Sadu: Sve što svaka mlada treba da zna',
+    excerpt: 'Odabir pravog makeup artista za dan venčanja jedna je od najvažnijih beauty odluka koje ćeš doneti. Evo svega što treba da znaš o svadbenoj šminki u Novom Sadu, od probnog šminkanja do dugotrajnih proizvoda koji traju tokom celog dana.',
+    image: 'https://instagram.fcnx3-1.fna.fbcdn.net/v/t51.82787-15/538923174_18182023069327073_5832727062227121294_n.jpg?stp=dst-jpg_e35_p640x640_sh0.08_tt6&_nc_cat=106&ig_cache_key=MzcwNjgxMTU0MjM1NDMwMzg5OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=gMaqVsEjbPAQ7kNvwE0qlwG&_nc_oc=AdpoPfkS0275AQXaf2rSju-1meFKanZwgxfRb93nF_jlGdrot-ZoNWPjm2mQrAYEOJAlzQX6VAfpV6Eg2nHhFkz8&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=3HBwwnlYv82v4isd4ntnHA&_nc_ss=7a22e&oh=00_Af0JjaSvDmtoh7Yp5mDH7QxaeJKBoEMP-DR6aGD-lohAeA&oe=69F2ADBE',
     category: 'Bridal',
     date: 'March 12, 2026',
     readTime: '5 min read',
@@ -17,9 +17,9 @@ const articles = [
   {
     id: 'professional-makeup-artist-weddings',
     slug: 'professional-makeup-artist-for-weddings',
-    title: 'Why You Need a Professional Makeup Artist for Your Wedding',
-    excerpt: 'Your wedding photos last forever. Discover why hiring a professional makeup artist - not a friend with good taste - is the smartest investment you can make for your wedding day beauty.',
-    image: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=80&auto=format&fit=crop',
+    title: 'Zašto ti je potreban profesionalni makeup artist za venčanje',
+    excerpt: 'Fotografije sa venčanja ostaju zauvek. Saznaj zašto je angažovanje profesionalnog makeup artista, a ne prijateljice sa dobrim ukusom, jedna od najpametnijih odluka koje možeš doneti za svoj poseban dan. Od dugotrajnih formula do prilagođenih tehnika, evo šta pravi profesionalac donosi na tvoj bridal beauty stol.',
+    image: 'https://instagram.fcnx3-1.fna.fbcdn.net/v/t51.82787-15/539393443_18182205484327073_741098811658807616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MzcwODI2MTE5NjcwMzAwNjY2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTkyMC5zZHIuQzMifQ%3D%3D&_nc_ohc=xRq5Gn2ocF0Q7kNvwEY53j3&_nc_oc=AdqpUQnjRnXTbYTDIu7r2qv60hsQlOdEmouRG8JcQiqUAuntLNQgYHKuAU_8fdY_WK8NAUM22QnFjow40kk0-pu_&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=3HBwwnlYv82v4isd4ntnHA&_nc_ss=7a22e&oh=00_Af0hGiRIA5tCXAWq6Wd-lU73UKpGpHR1NKr7AeNFh8BGxw&oe=69F2B3D4',
     category: 'Tips',
     date: 'February 5, 2026',
     readTime: '6 min read',
@@ -29,9 +29,9 @@ const articles = [
   {
     id: 'long-lasting-glam-makeup-tips',
     slug: 'long-lasting-glam-makeup-tips',
-    title: 'Long-Lasting Glam Makeup: Pro Tips to Stay Flawless All Night',
-    excerpt: 'A glam look should last from the aperitivo to the last dance. These professional techniques - from primer layering to setting sprays - will keep your makeup locked in place through any event.',
-    image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&q=80&auto=format&fit=crop',
+    title: 'Dugotrajni glam makeup: Profesionalni saveti da izgledaš besprekorno cele noći',
+    excerpt: 'Glam izgled treba da traje od prvog pića do poslednjeg plesa. Ove profesionalne tehnike, od slojevitog nanošenja prajmera do fiksatora za šminku, pomoći će da tvoj makeup ostane postojan tokom cele večeri. Bilo da se spremaš za gala događaj, venčanje ili noćni izlazak, evo kako da tvoj glam izgled ostane besprekorno svečan do ranih jutarnjih sati.',
+    image: 'https://instagram.fcnx3-1.fna.fbcdn.net/v/t51.82787-15/540244648_18182303338327073_357854210956754869_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=101&ig_cache_key=MzcwOTAyNTYxNTM2MzIyMTg1OQ%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTkyMC5zZHIuQzMifQ%3D%3D&_nc_ohc=6yawm1_jYCAQ7kNvwGxVgaC&_nc_oc=AdoDZjr5IBxHRdd_BwiAyUnKgcUdRs0JMTshTcKJDBjp9_GdLuExfx6pp-ByKE8uLX3aDnAf3taBUnXJB1x5F-of&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=3HBwwnlYv82v4isd4ntnHA&_nc_ss=7a22e&oh=00_Af32ogelZabO-0-qhFwneZ9CiRKv1TxNgWI7pQD1gDftnA&oe=69F289B0',
     category: 'Tips & Tricks',
     date: 'January 20, 2026',
     readTime: '4 min read',
@@ -49,11 +49,10 @@ export default function Blog() {
         <div className={styles.header}>
           <span className="section-tag">Beauty Journal</span>
           <h2 className="section-title">
-            Tips, trends &<br />bridal secrets.
+            Saveti, trendovi i<br />tajne za mlade.
           </h2>
           <p className="section-subtitle">
-            Expert advice on bridal beauty, long-wear techniques, and everything in between -
-            written for real women by a working makeup artist.
+            Stručni saveti o svadbenoj lepoti, dugotrajnom makeupu i svemu između, napisani za stvarne žene od strane profesionalnog makeup artista.
           </p>
         </div>
 
@@ -133,11 +132,9 @@ export default function Blog() {
         {/* SEO keyword blurb */}
         <div className={styles.seoBanner}>
           <div className={styles.seoText}>
-            <h3>Looking for a professional makeup artist in Novi Sad?</h3>
+            <h3>Tražiš profesionalnog makeup artista u Novom Sadu?</h3>
             <p>
-              Zharia Mirković offers bridal makeup, event makeup, and photoshoot services across Novi Sad and Serbia.
-              With over 8 years of experience and 500+ satisfied brides, she is one of Novi Sad's most sought-after
-              makeup artists. Book your consultation today.
+              Danka Mirković nudi svadbenu šminku, šminkanje za događaje i fotografisanja u Novom Sadu i širom Srbije. Sa više od 8 godina iskustva i preko 500 zadovoljnih mlada, važi za jednog od najtraženijih makeup artista u Novom Sadu. Zakaži svoje konsultacije već danas.
             </p>
           </div>
           <a href="#contact" className="btn-primary" style={{ flexShrink: 0 }}>Book a Consultation</a>

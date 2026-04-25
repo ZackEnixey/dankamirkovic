@@ -98,7 +98,7 @@ export default function Contact() {
               <div className={styles.mapPlaceholder} aria-label="Map of Novi Sad studio location">
                 <img
                   src="https://images.squarespace-cdn.com/content/v1/5db2c1c870cf53160ba6a917/e62fe82e-18f7-4fe3-9373-1d787740f043/1%2B-%2B4.jpeg"
-                  alt="Novi Sad city - Zharia Mirković makeup studio location"
+                  alt="Novi Sad city - Danka Mirković makeup studio location"
                   loading="lazy"
                 />
                 <div className={styles.mapPin}>

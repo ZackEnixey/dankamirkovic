@@ -79,7 +79,7 @@ export default function Services() {
           {services.map(svc => (
             <article key={svc.id} className={styles.card}>
               <div className={styles.cardImg}>
-                <img src={svc.image} alt={`${svc.title} by Zharia Mirković`} loading="lazy" />
+                <img src={svc.image} alt={`${svc.title} by Danka Mirković`} loading="lazy" />
                 {svc.tag && (
                   <span className={styles.cardTag} style={{ background: svc.tagColor }}>
                     {svc.tag}

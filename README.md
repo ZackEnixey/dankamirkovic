@@ -1,4 +1,4 @@
-# Zharia Mirković - Professional Makeup Artist Website
+# Danka Mirković - Professional Makeup Artist Website
 
 A modern, fully responsive single-page React website for a professional makeup artist.
 
@@ -63,7 +63,7 @@ The `vercel.json` handles SPA routing and asset caching automatically.
 
 ## Customization Checklist
 
-- [ ] Replace `Zharia Mirković` with real name throughout `index.html` and components
+- [ ] Replace `Danka Mirković` with real name throughout `index.html` and components
 - [ ] Update phone number in `Contact.jsx` and `Footer.jsx`
 - [ ] Update email in `Contact.jsx` and `Footer.jsx`
 - [ ] Update Instagram/TikTok handles in `Social.jsx` and `Footer.jsx`

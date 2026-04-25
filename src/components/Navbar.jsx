@@ -3,12 +3,12 @@ import { Menu, X } from 'lucide-react'
 import styles from './Navbar.module.css'
 
 const navLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Gallery', href: '#gallery' },
+  { label: 'O nama', href: '#about' },
+  { label: 'Usluge', href: '#services' },
+  { label: 'Galerija', href: '#gallery' },
   { label: 'Testimonials', href: '#testimonials' },
   { label: 'Blog', href: '#blog' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Kontakt', href: '#contact' },
 ]
 
 export default function Navbar() {
@@ -27,7 +27,7 @@ export default function Navbar() {
     <header className={`${styles.navbar} ${scrolled ? styles.scrolled : ''}`}>
       <div className={`container ${styles.inner}`}>
         <a href="#" className={styles.logo} onClick={close}>
-          <span className={styles.logoScript}>Zharia</span>
+          <span className={styles.logoScript}>Danka</span>
           <span className={styles.logoSub}>Mirković</span>
         </a>
 
@@ -38,7 +38,7 @@ export default function Navbar() {
             </a>
           ))}
           <a href="#contact" className="btn-primary" style={{ fontSize: '0.75rem', padding: '0.65rem 1.5rem' }} onClick={close}>
-            Book Now
+            Zakažite termin
           </a>
         </nav>
 

@@ -53,7 +53,7 @@ export default function Social() {
             Beauty that<br />keeps giving.
           </h2>
           <p className="section-subtitle">
-            Join thousands of beauty lovers for daily inspiration, tutorials, and behind-the-scenes glimpses.
+            Pridruži se hiljadama ljubitelja lepote i svakodnevno pronađi inspiraciju, tutorijale i pogled iza scene.
           </p>
         </div>
 
