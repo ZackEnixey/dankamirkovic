@@ -22,8 +22,8 @@ const channels = [
   {
     icon: Instagram,
     label: 'Instagram DM',
-    value: '@danka.mirkovic',
-    href: 'https://www.instagram.com/danka.mirkovic',
+    value: '@dankam.makeup',
+    href: 'https://www.instagram.com/dankam.makeup',
     color: 'var(--plum)',
     bg: 'var(--plum-pale)',
   },
@@ -162,7 +162,7 @@ export default function Contact() {
                       name="email"
                       type="email"
                       required
-                      placeholder="your@email.com"
+                      placeholder="danka.mirkovic2@gmail.com"
                       value={form.email}
                       onChange={handleChange}
                     />

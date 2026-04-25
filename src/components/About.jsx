@@ -16,14 +16,14 @@ export default function About() {
           <div className={styles.imageCollage}>
             <div className={styles.imgMain}>
               <img
-                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=1200&q=80&auto=format&fit=crop"
                 alt="Danka Mirković professional makeup artist portrait"
                 loading="lazy"
               />
             </div>
             <div className={styles.imgAccent}>
               <img
-                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80&auto=format&fit=crop"
+                src="https://instagram.fcnx3-1.fna.fbcdn.net/v/t51.75761-15/468542652_18155491144327073_6117370130598358752_n.jpg?stp=dst-jpg_e35_p640x640_sh0.08_tt6&_nc_cat=107&ig_cache_key=MzUwOTkwNzMyNDk1MDIyMjU1OA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=4-PJmdWWqMcQ7kNvwE_VzPS&_nc_oc=AdpL9rybgf_EEwpexqIheujZq0dyZ3Kl3R1YRhRUQgPNqj-m4YTj8u2mf5fI6Rova5Y-C9umvQWmkLX0OBo5TXFz&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=wLCcMXUyTOn3HenvAcVvYA&_nc_ss=7a22e&oh=00_Af1uYp_9e4_lRgNb8RpWcDXG6ACPRNujNplGzotIbKzR5Q&oe=69F299CA"
                 alt="Makeup tools and professional brushes"
                 loading="lazy"
               />

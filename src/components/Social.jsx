@@ -3,7 +3,7 @@ import styles from './Social.module.css'
 const socials = [
   {
     name: 'Instagram',
-    handle: '@danka.mirkovic',
+    handle: '@dankam.makeup',
     url: 'https://www.instagram.com/danka.mirkovic',
     followers: '24.8K',
     desc: 'Behind the scenes, before & afters, and daily beauty inspo.',
@@ -17,15 +17,15 @@ const socials = [
       </svg>
     ),
     preview: [
-      'https://images.unsplash.com/photo-1512207736890-6ffed8a84e8d?w=200&q=70&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=200&q=70&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=200&q=70&auto=format&fit=crop',
+      'https://instagram.fcnx3-1.fna.fbcdn.net/v/t39.30808-6/467978809_18155144968327073_5847919658061063829_n.jpg?stp=dst-jpg_e35_p640x640_sh0.08_tt6&_nc_cat=100&ig_cache_key=MzM3NTc3NjUxNDE2ODYzNzk3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=irYLBy40YcsQ7kNvwFHxNzW&_nc_oc=AdrPEi7NbnDfr3vD95CamXkzdxQ0E3wQbVFUgdV0IXkh4OF3PQKyQigg06XZayL6dFhlutpJUbxRVi10EsRFwxG4&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=wo7FYcYmjYMmjlrZ3ejBlw&_nc_ss=7a22e&oh=00_Af0EhvK4z6CcHnnT0YwVac483qpidqqltvztIwUhy1is_g&oe=69F277FD',
+      'https://instagram.fcnx3-1.fna.fbcdn.net/v/t39.30808-6/468051913_18155144992327073_2902922338944109166_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&ig_cache_key=MzM3NzMxNTkxMzM2OTEyMzA2MA%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=LqTUfxdn2xUQ7kNvwEB3x28&_nc_oc=AdoCpeUXL_wNW1ieysPRdh_ad3TBNrw8NPTbhzvXrlmcPWgntSgJmCN6XQC1azc8IXJsHvpysVlw9kx2XfmcBRci&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=x_kFRyPNW6BKvd8w-A8c0w&_nc_ss=7a22e&oh=00_Af0eZ31cegRveh4O-9gSu03u4id2GxOpIZ1vfaqJlv1WQA&oe=69F28094',
+      'https://instagram.fcnx3-1.fna.fbcdn.net/v/t39.30808-6/468014016_18155144935327073_5578934107512206013_n.jpg?stp=dst-jpg_e35_p640x640_sh0.08_tt6&_nc_cat=103&ig_cache_key=MzM3ODYwNzY4NzQyOTM5MDU3Mg%3D%3D.3-ccb7-5&ccb=7-5&_nc_sid=58cdad&efg=eyJ2ZW5jb2RlX3RhZyI6InhwaWRzLjE0NDB4MTc5NS5zZHIuQzMifQ%3D%3D&_nc_ohc=OXvIMjFvFNIQ7kNvwE5kxXH&_nc_oc=Adp9_INqyXPxNz7tiHiOP1rNtPyjGdOLtZKqUzGSX6zyPZgzaJ36n_lOshfF15TShqeuriX7pm2K1qtG7AeKahPN&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=instagram.fcnx3-1.fna&_nc_gid=x_kFRyPNW6BKvd8w-A8c0w&_nc_ss=7a22e&oh=00_Af3nTmrI1s-LJ8aEpzdhl_dxipwJvrOrv4L3bF2dTFHGeQ&oe=69F28B60',
     ],
   },
   {
     name: 'TikTok',
-    handle: '@danka.mirkovic',
-    url: 'https://www.tiktok.com/@danka.mirkovic',
+    handle: '@dankam.makeup',
+    url: 'https://www.tiktok.com/@dankam.makeup',
     followers: '61.3K',
     desc: 'Makeup tutorials, transformations, and tips you can actually use.',
     color: '#000000',
@@ -36,9 +36,9 @@ const socials = [
       </svg>
     ),
     preview: [
-      'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=200&q=70&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1598300056393-4afd99d8b38a?w=200&q=70&auto=format&fit=crop',
-      'https://images.unsplash.com/photo-1631212518684-c47c6ab38de9?w=200&q=70&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=200&q=70&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=200&q=70&auto=format&fit=crop',
+      'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=200&q=70&auto=format&fit=crop',
     ],
   },
 ]

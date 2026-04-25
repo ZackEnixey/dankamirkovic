@@ -23,9 +23,9 @@ const reviews = [
   },
   {
     id: 3,
-    name: 'Ana Petrović',
+    name: 'Noah Miller',
     role: 'Corporate Event, 2024',
-    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&q=80&auto=format&fit=crop&face',
+    avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&q=80&auto=format&fit=crop&face',
     text: "I booked Danka for a gala dinner and she created the most elegant glam look I have ever worn. Professional, punctual, and genuinely talented. I've already referred three of my colleagues to her.",
     rating: 5,
     look: 'Event / Glam',

@@ -31,7 +31,7 @@ const articles = [
     slug: 'long-lasting-glam-makeup-tips',
     title: 'Long-Lasting Glam Makeup: Pro Tips to Stay Flawless All Night',
     excerpt: 'A glam look should last from the aperitivo to the last dance. These professional techniques - from primer layering to setting sprays - will keep your makeup locked in place through any event.',
-    image: 'https://images.unsplash.com/photo-1631212518684-c47c6ab38de9?w=700&q=80&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1517841905240-472988babdf9?w=1200&q=80&auto=format&fit=crop',
     category: 'Tips & Tricks',
     date: 'January 20, 2026',
     readTime: '4 min read',
